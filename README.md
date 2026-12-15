@@ -1,7 +1,20 @@
-<a href="https://github.com/dhia-eddine-mahdaoui/devicedeck"><img src="./cover.png" width="100%" alt="Dhia Eddine Mahdaoui — Software engineer building web platforms, desktop apps and AI tools"></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="day.svg"><img width="100%" src="night.svg" alt="Dhia Eddine Mahdaoui, software engineer"></picture>
 
-I build publishing platforms for newsrooms, universities and healthcare organisations. I work directly with clients, from planning the first release to migrating years of content and keeping the site running after launch.
+I build multilingual publishing platforms at **Drupart**. I rebuilt the Arabic health site Sehatok, migrated its articles and media, and kept old links working through the switch. For the Doha Institute, I built a bilingual podcast platform that turns recordings into draft summaries for editors.
 
-One recent project was a bilingual podcast platform for the Doha Institute. I built the site and audio player, connected the episode catalogue to Omny Studio and gave editors a way to generate draft summaries from recordings.
+**Desktop releases**
 
-**Try my desktop apps** &nbsp; · &nbsp; [DeviceDeck](https://github.com/dhia-eddine-mahdaoui/devicedeck/releases/latest) for testing layouts &nbsp; · &nbsp; [Folio](https://github.com/dhia-eddine-mahdaoui/folio-review/releases/latest) for checking financial reports &nbsp; · &nbsp; [Shortlist](https://github.com/dhia-eddine-mahdaoui/shortlist/releases/latest) for tracking applications
+<a href="https://github.com/dhia-eddine-mahdaoui/devicedeck/releases/latest"><img src="devicedeck.svg" width="32%" alt="DeviceDeck — Test a site across devices"></a> <a href="https://github.com/dhia-eddine-mahdaoui/folio-review/releases/latest"><img src="folio-review.svg" width="32%" alt="Folio — Check figures against reports"></a> <a href="https://github.com/dhia-eddine-mahdaoui/shortlist/releases/latest"><img src="shortlist.svg" width="32%" alt="Shortlist — Track applications and follow-ups"></a>
+
+<details>
+<summary>Watch DeviceDeck and Folio in action</summary>
+
+**DeviceDeck** — Compare layouts and scroll through the same page on several screen sizes.
+
+![DeviceDeck demo](devicedeck.gif)
+
+**Folio** — Trace a financial figure back to the source page and investigate a discrepancy.
+
+![Folio demo](folio-review.gif)
+
+</details>
