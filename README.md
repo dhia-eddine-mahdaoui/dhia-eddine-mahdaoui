@@ -4,14 +4,20 @@ I build multilingual publishing platforms at **Drupart**. I rebuilt the Arabic h
 
 I work with clients from the first requirements discussion through launch, then handle production issues and ship fixes.
 
-**Desktop releases**
+**Desktop apps**
+
+<a href="https://github.com/dhia-eddine-mahdaoui/CanvasDeck"><img src="canvasdeck.svg" width="95%" alt="CanvasDeck — Find out why Drupal Canvas hides a component, and fix it"></a>
 
 <a href="https://github.com/dhia-eddine-mahdaoui/MailDeck/releases/latest"><img src="maildeck.svg" width="47%" alt="MailDeck — Check emails before sending"></a> <a href="https://github.com/dhia-eddine-mahdaoui/devicedeck/releases/latest"><img src="devicedeck.svg" width="47%" alt="DeviceDeck — Test a site across devices"></a>
 
 <a href="https://github.com/dhia-eddine-mahdaoui/folio-review/releases/latest"><img src="folio-review.svg" width="47%" alt="Folio — Check figures against reports"></a> <a href="https://github.com/dhia-eddine-mahdaoui/shortlist/releases/latest"><img src="shortlist.svg" width="47%" alt="Shortlist — Track applications and follow-ups"></a>
 
 <details>
-<summary>Watch MailDeck, DeviceDeck and Folio in action</summary>
+<summary>Watch CanvasDeck, MailDeck, DeviceDeck and Folio in action</summary>
+
+**[CanvasDeck](https://github.com/dhia-eddine-mahdaoui/CanvasDeck)** — Check a Drupal theme, see which components Canvas will hide and fix them in a draft. [Watch the narrated demo](https://github.com/dhia-eddine-mahdaoui/CanvasDeck/blob/main/docs/media/canvasdeck.mp4).
+
+![CanvasDeck demo](https://raw.githubusercontent.com/dhia-eddine-mahdaoui/CanvasDeck/main/docs/media/canvasdeck.gif)
 
 **[MailDeck](https://github.com/dhia-eddine-mahdaoui/MailDeck#follow-the-bug)** — See why a newsletter loses its contrast in an Outlook preview and check the fix.
 
