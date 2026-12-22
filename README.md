@@ -10,6 +10,9 @@ I work with clients from the first requirements discussion through launch, then 
 
 <a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
 
+On **npm**: [figma-agent-bridge-mcp](https://www.npmjs.com/package/figma-agent-bridge-mcp) · [folio-review-mcp](https://www.npmjs.com/package/folio-review-mcp) · [internal-context-mcp](https://www.npmjs.com/package/internal-context-mcp)<br>
+On **PyPI**: [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)
+
 **Desktop apps**
 
 <a href="https://github.com/dhia-eddine-mahdaoui/CanvasDeck"><img src="canvasdeck.svg" width="95%" alt="CanvasDeck — Find out why Drupal Canvas hides a component, and fix it"></a>
