@@ -1,8 +1,14 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="day.svg"><img width="100%" src="night.svg" alt="Dhia Eddine Mahdaoui, software engineer"></picture>
 
+**[Portfolio](https://dhia-eddine-mahdaoui.github.io/)** · [LinkedIn](https://www.linkedin.com/in/dhia-mahdaoui/) · [Email](mailto:mahdaoui592@gmail.com)
+
 I build multilingual publishing platforms at **Drupart**. I rebuilt the Arabic health site Sehatok, migrated its articles and media, and kept old links working through the switch. For the Doha Institute, I built a bilingual podcast platform that turns recordings into draft summaries for editors.
 
 I work with clients from the first requirements discussion through launch, then handle production issues and ship fixes.
+
+**Tools for AI assistants**
+
+<a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
 
 **Desktop apps**
 
