@@ -1,8 +1,8 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="day.svg"><img width="100%" src="night.svg" alt="Dhia Eddine Mahdaoui, software engineer"></picture>
 
-**[Portfolio](https://dhia-eddine-mahdaoui.github.io/)** · [LinkedIn](https://www.linkedin.com/in/dhia-mahdaoui/) · [Email](mailto:mahdaoui592@gmail.com)
+**[Portfolio](https://dhia-eddine-mahdaoui.github.io/)** · [LinkedIn](https://www.linkedin.com/in/dhia-mahdaoui/) · [Drupal.org](https://www.drupal.org/u/dhia-eddine-mahdaoui) · [Email](mailto:mahdaoui592@gmail.com)
 
-I build multilingual publishing platforms at **Drupart**. I rebuilt the Arabic health site Sehatok, migrated its articles and media, and kept old links working through the switch. For the Doha Institute, I built a bilingual podcast platform that turns recordings into draft summaries for editors.
+I build multilingual publishing platforms at **Drupart**. I rebuilt an Arabic health site, migrated its articles and media, and kept old links working through the switch. For a research institute, I built a bilingual podcast platform that turns recordings into draft summaries for editors.
 
 I work with clients from the first requirements discussion through launch, then handle production issues and ship fixes.
 
@@ -11,7 +11,8 @@ I work with clients from the first requirements discussion through launch, then 
 <a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
 
 On **npm**: [figma-agent-bridge-mcp](https://www.npmjs.com/package/figma-agent-bridge-mcp) · [folio-review-mcp](https://www.npmjs.com/package/folio-review-mcp) · [internal-context-mcp](https://www.npmjs.com/package/internal-context-mcp)<br>
-On **PyPI**: [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)
+On **PyPI**: [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)<br>
+On **Drupal.org**: a merged fix in [Reset Password Email/SMS OTP](https://www.drupal.org/project/reset_password_email_otp), and open fixes for [Drupal Canvas](https://www.drupal.org/project/canvas), [MathJax](https://www.drupal.org/project/mathjax) and [Social Auth](https://www.drupal.org/project/social_auth)
 
 **Desktop apps**
 
