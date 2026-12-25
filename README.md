@@ -8,10 +8,12 @@ I work with clients from the first requirements discussion through launch, then 
 
 **Tools for AI assistants**
 
-<a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/eisencut"><img src="eisencut.svg" width="47%" alt="Eisencut — Turn a song and footage into a music video"></a>
+
+<a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
 
 On **npm**: [figma-agent-bridge-mcp](https://www.npmjs.com/package/figma-agent-bridge-mcp) · [folio-review-mcp](https://www.npmjs.com/package/folio-review-mcp) · [internal-context-mcp](https://www.npmjs.com/package/internal-context-mcp)<br>
-On **PyPI**: [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)<br>
+On **PyPI**: [eisencut](https://pypi.org/project/eisencut) · [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)<br>
 On **Drupal.org**: a merged fix in [Reset Password Email/SMS OTP](https://www.drupal.org/project/reset_password_email_otp), and open fixes for [Drupal Canvas](https://www.drupal.org/project/canvas), [MathJax](https://www.drupal.org/project/mathjax) and [Social Auth](https://www.drupal.org/project/social_auth)
 
 **Desktop apps**
