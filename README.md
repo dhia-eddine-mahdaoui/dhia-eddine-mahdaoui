@@ -8,9 +8,8 @@ I work with clients from the first requirements discussion through launch, then 
 
 **Tools for AI assistants**
 
-<a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="47%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/eisencut"><img src="eisencut.svg" width="47%" alt="Eisencut — Turn a song and footage into a music video"></a>
-
-<a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="47%" alt="Clipwright — Turn long videos into short clips"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/figma-agent-bridge"><img src="figma-agent-bridge.svg" width="49%" alt="Figma Agent Bridge — Design in Figma from your AI chat"></a> <a href="https://github.com/dhia-eddine-mahdaoui/eisencut"><img src="eisencut.svg" width="49%" alt="Eisencut — Turn a song and footage into a music video"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/clipwright"><img src="clipwright.svg" width="49%" alt="Clipwright — Turn long videos into short clips"></a> <a href="https://github.com/dhia-eddine-mahdaoui/internal-context-mcp"><img src="internal-context.svg" width="49%" alt="Internal Context — Answers from your docs, with sources"></a>
 
 On **npm**: [figma-agent-bridge-mcp](https://www.npmjs.com/package/figma-agent-bridge-mcp) · [folio-review-mcp](https://www.npmjs.com/package/folio-review-mcp) · [internal-context-mcp](https://www.npmjs.com/package/internal-context-mcp)<br>
 On **PyPI**: [eisencut](https://pypi.org/project/eisencut) · [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)<br>
@@ -18,11 +17,9 @@ On **Drupal.org**: a merged fix in [Reset Password Email/SMS OTP](https://www.dr
 
 **Desktop apps**
 
-<a href="https://github.com/dhia-eddine-mahdaoui/CanvasDeck"><img src="canvasdeck.svg" width="95%" alt="CanvasDeck — Find out why Drupal Canvas hides a component, and fix it"></a>
-
-<a href="https://github.com/dhia-eddine-mahdaoui/MailDeck/releases/latest"><img src="maildeck.svg" width="47%" alt="MailDeck — Check emails before sending"></a> <a href="https://github.com/dhia-eddine-mahdaoui/devicedeck/releases/latest"><img src="devicedeck.svg" width="47%" alt="DeviceDeck — Test a site across devices"></a>
-
-<a href="https://github.com/dhia-eddine-mahdaoui/folio-review/releases/latest"><img src="folio-review.svg" width="47%" alt="Folio — Check figures against reports"></a> <a href="https://github.com/dhia-eddine-mahdaoui/shortlist/releases/latest"><img src="shortlist.svg" width="47%" alt="Shortlist — Track applications and follow-ups"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/CanvasDeck"><img src="canvasdeck.svg" width="99%" alt="CanvasDeck — Find out why Drupal Canvas hides a component, and fix it"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/MailDeck/releases/latest"><img src="maildeck.svg" width="49%" alt="MailDeck — Check emails before sending"></a> <a href="https://github.com/dhia-eddine-mahdaoui/devicedeck/releases/latest"><img src="devicedeck.svg" width="49%" alt="DeviceDeck — Test a site across devices"></a>
+<a href="https://github.com/dhia-eddine-mahdaoui/folio-review/releases/latest"><img src="folio-review.svg" width="49%" alt="Folio — Check figures against reports"></a> <a href="https://github.com/dhia-eddine-mahdaoui/shortlist/releases/latest"><img src="shortlist.svg" width="49%" alt="Shortlist — Track applications and follow-ups"></a>
 
 <details>
 <summary>Watch CanvasDeck, MailDeck, DeviceDeck and Folio in action</summary>
