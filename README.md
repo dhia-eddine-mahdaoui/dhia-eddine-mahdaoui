@@ -13,7 +13,7 @@ I work with clients from the first requirements discussion through launch, then 
 
 On **npm**: [figma-agent-bridge-mcp](https://www.npmjs.com/package/figma-agent-bridge-mcp) · [folio-review-mcp](https://www.npmjs.com/package/folio-review-mcp) · [internal-context-mcp](https://www.npmjs.com/package/internal-context-mcp)<br>
 On **PyPI**: [eisencut](https://pypi.org/project/eisencut) · [clipwright-studio](https://pypi.org/project/clipwright-studio) · [agent-security-eval](https://pypi.org/project/agent-security-eval) · [account-reconciler](https://pypi.org/project/account-reconciler)<br>
-On **Drupal.org**: a merged fix in [Reset Password Email/SMS OTP](https://www.drupal.org/project/reset_password_email_otp), and open fixes for [MathJax](https://www.drupal.org/project/mathjax) and [Social Auth](https://www.drupal.org/project/social_auth)
+On **Drupal.org**: my module [Post-Quantum Cryptography](https://www.drupal.org/project/pqc) (alpha), which tests whether a site and the services it calls support post-quantum key exchange; a merged fix in [Reset Password Email/SMS OTP](https://www.drupal.org/project/reset_password_email_otp); and open fixes for [MathJax](https://www.drupal.org/project/mathjax) and [Social Auth](https://www.drupal.org/project/social_auth)
 
 **Desktop apps**
 
